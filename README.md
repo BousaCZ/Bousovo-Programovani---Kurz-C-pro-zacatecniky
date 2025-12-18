@@ -1,2 +1,2 @@
-# Bou-ovo-Programov-n---Kurz-C-pro-za-te-n-ky
+# Boušovo Programování - Kurz C++ pro začátečníky
 Kurz Programování v C++
